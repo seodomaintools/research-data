@@ -1,0 +1,16 @@
+crawler,sites_blocking,percent_blocking,sites_naming_it,percent_blocking_by_name
+GPTBot,1085,16.7,893,13.7
+OAI-SearchBot,444,6.8,251,3.9
+ChatGPT-User,559,8.6,366,5.6
+ClaudeBot,1038,16,831,12.8
+Claude-SearchBot,443,6.8,233,3.6
+Claude-User,468,7.2,259,4
+Google-Extended,933,14.3,734,11.3
+PerplexityBot,635,9.8,440,6.8
+Perplexity-User,495,7.6,275,4.2
+CCBot,1141,17.5,925,14.2
+Applebot-Extended,920,14.1,707,10.9
+Bytespider,1141,17.5,919,14.1
+meta-externalagent,955,14.7,739,11.4
+Amazonbot,924,14.2,711,10.9
+Googlebot,145,2.2,10,0.2

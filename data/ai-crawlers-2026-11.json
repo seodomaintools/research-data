@@ -1,0 +1,141 @@
+{
+ "source": "SEODomainTools AI Crawler Report, 2026-11",
+ "url": "https://seodomaintools.com/research/ai-crawlers/",
+ "license": "CC BY 4.0, credit SEODomainTools with a link to the url above",
+ "list_id": "K9YYW",
+ "date": "2026-11-19",
+ "checked": 10000,
+ "with_site": 7913,
+ "readable": 6502,
+ "unreadable": 1411,
+ "robots_file": 5914,
+ "closed_to_all": 145,
+ "agents": {
+  "GPTBot": {
+   "blocked": 1085,
+   "pct": 16.7,
+   "named": 893,
+   "blocked_by_name": 13.7,
+   "og": 944
+  },
+  "OAI-SearchBot": {
+   "blocked": 444,
+   "pct": 6.8,
+   "named": 251,
+   "blocked_by_name": 3.9,
+   "og": 303
+  },
+  "ChatGPT-User": {
+   "blocked": 559,
+   "pct": 8.6,
+   "named": 366,
+   "blocked_by_name": 5.6,
+   "og": 418
+  },
+  "ClaudeBot": {
+   "blocked": 1038,
+   "pct": 16.0,
+   "named": 831,
+   "blocked_by_name": 12.8,
+   "og": 897
+  },
+  "Claude-SearchBot": {
+   "blocked": 443,
+   "pct": 6.8,
+   "named": 233,
+   "blocked_by_name": 3.6,
+   "og": 302
+  },
+  "Claude-User": {
+   "blocked": 468,
+   "pct": 7.2,
+   "named": 259,
+   "blocked_by_name": 4.0,
+   "og": 328
+  },
+  "Google-Extended": {
+   "blocked": 933,
+   "pct": 14.3,
+   "named": 734,
+   "blocked_by_name": 11.3,
+   "og": 792
+  },
+  "PerplexityBot": {
+   "blocked": 635,
+   "pct": 9.8,
+   "named": 440,
+   "blocked_by_name": 6.8,
+   "og": 494
+  },
+  "Perplexity-User": {
+   "blocked": 495,
+   "pct": 7.6,
+   "named": 275,
+   "blocked_by_name": 4.2,
+   "og": 354
+  },
+  "CCBot": {
+   "blocked": 1141,
+   "pct": 17.5,
+   "named": 925,
+   "blocked_by_name": 14.2,
+   "og": 1000
+  },
+  "Applebot-Extended": {
+   "blocked": 920,
+   "pct": 14.1,
+   "named": 707,
+   "blocked_by_name": 10.9,
+   "og": 779
+  },
+  "Bytespider": {
+   "blocked": 1141,
+   "pct": 17.5,
+   "named": 919,
+   "blocked_by_name": 14.1,
+   "og": 1000
+  },
+  "meta-externalagent": {
+   "blocked": 955,
+   "pct": 14.7,
+   "named": 739,
+   "blocked_by_name": 11.4,
+   "og": 814
+  },
+  "Amazonbot": {
+   "blocked": 924,
+   "pct": 14.2,
+   "named": 711,
+   "blocked_by_name": 10.9,
+   "og": 783
+  },
+  "Googlebot": {
+   "blocked": 145,
+   "pct": 2.2,
+   "named": 10,
+   "blocked_by_name": 0.2,
+   "og": 0
+  }
+ },
+ "named_any_ai": 1796,
+ "block_any_training": 1288,
+ "block_big4": 641,
+ "llms": 939,
+ "llms_base": 7849,
+ "bands": {
+  "top1k": {
+   "n": 565,
+   "gptbot": 16.6,
+   "any_training": 24.8
+  },
+  "rest": {
+   "n": 5792,
+   "gptbot": 14.7,
+   "any_training": 19.8
+  }
+ },
+ "open_to_google": 6357,
+ "train_not_search_openai": 643,
+ "search_blocked_openai": 303,
+ "gptbot_open_google": 944
+}

@@ -1,0 +1,222 @@
+{
+ "source": "SEODomainTools Domain Health Report, November 2026",
+ "url": "https://seodomaintools.com/research/domain-health/",
+ "license": "CC BY 4.0, credit SEODomainTools with a link to the url above",
+ "checked": 10000,
+ "list_id": "K9YYW",
+ "date": "2026-11-05",
+ "dns_unread": 24,
+ "receives_mail": 7325,
+ "no_mail": 2651,
+ "dmarc": {
+  "reject": {
+   "n": 2602,
+   "of": 7325,
+   "pct": 35.5
+  },
+  "quarantine": {
+   "n": 1890,
+   "of": 7325,
+   "pct": 25.8
+  },
+  "none": {
+   "n": 1564,
+   "of": 7325,
+   "pct": 21.4
+  },
+  "missing": {
+   "n": 1251,
+   "of": 7325,
+   "pct": 17.1
+  },
+  "invalid": {
+   "n": 18,
+   "of": 7325,
+   "pct": 0.2
+  }
+ },
+ "dmarc_enforcing": {
+  "n": 4492,
+  "of": 7325,
+  "pct": 61.3
+ },
+ "dmarc_rua": {
+  "n": 5282,
+  "of": 6074,
+  "pct": 87.0
+ },
+ "spf_missing": {
+  "n": 495,
+  "of": 7325,
+  "pct": 6.8
+ },
+ "spf_multiple": {
+  "n": 52,
+  "of": 9976,
+  "pct": 0.5
+ },
+ "spf_hardfail": {
+  "n": 3192,
+  "of": 6830,
+  "pct": 46.7
+ },
+ "spf_softfail": {
+  "n": 3207,
+  "of": 6830,
+  "pct": 47.0
+ },
+ "silent_locked": {
+  "n": 383,
+  "of": 2651,
+  "pct": 14.4
+ },
+ "silent_no_dmarc": {
+  "n": 1987,
+  "of": 2651,
+  "pct": 75.0
+ },
+ "dnssec": {
+  "n": 1048,
+  "of": 10000,
+  "pct": 10.5
+ },
+ "caa": {
+  "n": 2066,
+  "of": 9983,
+  "pct": 20.7
+ },
+ "apex_missing": {
+  "n": 350,
+  "of": 8752,
+  "pct": 4.0
+ },
+ "www_missing": {
+  "n": 526,
+  "of": 8752,
+  "pct": 6.0
+ },
+ "websites": 6352,
+ "https_failed": {
+  "n": 254,
+  "of": 8761,
+  "pct": 2.9
+ },
+ "headers": {
+  "hsts": {
+   "n": 3764,
+   "of": 6352,
+   "pct": 59.3
+  },
+  "csp": {
+   "n": 2232,
+   "of": 6352,
+   "pct": 35.1
+  },
+  "xfo": {
+   "n": 3162,
+   "of": 6352,
+   "pct": 49.8
+  },
+  "xcto": {
+   "n": 3062,
+   "of": 6352,
+   "pct": 48.2
+  },
+  "referrer": {
+   "n": 1745,
+   "of": 6352,
+   "pct": 27.5
+  },
+  "permissions": {
+   "n": 753,
+   "of": 6352,
+   "pct": 11.9
+  }
+ },
+ "hsts_year": {
+  "n": 2836,
+  "of": 3764,
+  "pct": 75.3
+ },
+ "hsts_preload": {
+  "n": 1340,
+  "of": 3764,
+  "pct": 35.6
+ },
+ "all_six": {
+  "n": 288,
+  "of": 6352,
+  "pct": 4.5
+ },
+ "none_of_six": {
+  "n": 1463,
+  "of": 6352,
+  "pct": 23.0
+ },
+ "xpb": {
+  "n": 940,
+  "of": 6352,
+  "pct": 14.8
+ },
+ "redirect_hops2": {
+  "n": 907,
+  "of": 6352,
+  "pct": 14.3
+ },
+ "by_band": [
+  {
+   "band": "1 to 1,000",
+   "dmarc_enforcing": {
+    "n": 522,
+    "of": 699,
+    "pct": 74.7
+   },
+   "hsts": {
+    "n": 401,
+    "of": 569,
+    "pct": 70.5
+   },
+   "csp": {
+    "n": 298,
+    "of": 569,
+    "pct": 52.4
+   }
+  },
+  {
+   "band": "1,001 to 5,000",
+   "dmarc_enforcing": {
+    "n": 1851,
+    "of": 2876,
+    "pct": 64.4
+   },
+   "hsts": {
+    "n": 1548,
+    "of": 2470,
+    "pct": 62.7
+   },
+   "csp": {
+    "n": 935,
+    "of": 2470,
+    "pct": 37.9
+   }
+  },
+  {
+   "band": "5,001 to 10,000",
+   "dmarc_enforcing": {
+    "n": 2119,
+    "of": 3750,
+    "pct": 56.5
+   },
+   "hsts": {
+    "n": 1815,
+    "of": 3313,
+    "pct": 54.8
+   },
+   "csp": {
+    "n": 999,
+    "of": 3313,
+    "pct": 30.2
+   }
+  }
+ ]
+}
