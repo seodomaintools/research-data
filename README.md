@@ -8,11 +8,52 @@ The numbers behind our reports on how the most-used websites are set up. Every f
 | AI Crawler Rules | 2026-11-19 | [CSV](data/ai-crawlers-2026-11.csv), [JSON](data/ai-crawlers-2026-11.json) | [Report](https://seodomaintools.com/research/ai-crawlers/) |
 | Domain Health | 2026-11-05 | [CSV](data/domain-health-2026-11.csv), [JSON](data/domain-health-2026-11.json) | [Report](https://seodomaintools.com/research/domain-health/) |
 
-## A Few of the Numbers
+## What We Found
 
-- **16.7%** of sites with a readable robots.txt answer block GPTBot (1,085 of 6,502).
-- **61.3%** of domains that receive mail enforce DMARC (4,492 of 7,325).
-- **11.1%** of home pages have no meta description (448 of 4,031).
+### Which AI Crawlers Get Blocked
+
+Share of the 6,502 sites with a readable robots.txt answer that keep each crawler off the whole site.
+
+| Crawler | Run By | Used For | Sites Blocking It |
+|---|---|---|---|
+| CCBot | Common Crawl | Public web archive, widely used to train AI | 17.5% |
+| Bytespider | ByteDance | AI training | 17.5% |
+| GPTBot | OpenAI | AI training | 16.7% |
+| ClaudeBot | Anthropic | AI training | 16.0% |
+| Google-Extended | Google | Controls use in Gemini, not Google Search | 14.3% |
+| PerplexityBot | Perplexity | AI search | 9.8% |
+| OAI-SearchBot | OpenAI | ChatGPT search | 6.8% |
+| Googlebot | Google | Google Search | 2.2% |
+
+Sites block training crawlers about twice as often as the ones that power AI search. Of the 7,849 sites we could ask for an llms.txt file, 12.0% have one.
+
+### Email and Domain Security
+
+| Check | Share | Measured On |
+|---|---|---|
+| DMARC set to reject | 35.5% | Domains that receive mail |
+| DMARC set to quarantine | 25.8% | Domains that receive mail |
+| DMARC set to monitor only (`p=none`) | 21.4% | Domains that receive mail |
+| No DMARC record | 17.1% | Domains that receive mail |
+| No SPF record | 6.8% | Domains that receive mail |
+| No DMARC record | 75.0% | Domains that don't receive mail |
+| DNSSEC turned on | 10.5% | All domains checked |
+| CAA record present | 20.7% | Domains whose CAA lookup answered |
+
+### Home Page SEO
+
+| Check | Share of Home Pages |
+|---|---|
+| No meta description | 11.1% |
+| Title longer than 60 characters | 22.6% |
+| Exactly one H1 heading | 65.1% |
+| No H1 heading | 23.9% |
+| No canonical tag | 22.2% |
+| Any structured data | 54.6% |
+| Social sharing image set | 62.8% |
+| All the basics in place* | 33.7% |
+
+*A title of 60 characters or fewer, a description of 50 or more, one H1, a canonical tag pointing to the page itself, a mobile viewport and a language set.
 
 ## How to Read the Files
 
