@@ -79,7 +79,7 @@ The six basics are a title of 60 characters or fewer, a description of 50 or mor
 | Domain and email security | November 5, 2026 | [CSV](data/domain-health-2026-11.csv), [JSON](data/domain-health-2026-11.json) |
 | Home page SEO | December 21, 2026 | [CSV](data/home-pages-2026-12.csv), [JSON](data/home-pages-2026-12.json) |
 
-In the crawler file, each row is one crawler. In the other two CSV files, each row is one measure: how many matched, how many it was measured on, and the percentage. These are totals. No single website is named with its result.
+In the crawler file, each row is one crawler. In the other two CSV files, each row is one measure: how many matched, how many it was measured on, and the percentage. These are totals. No single website is named with its result. The same numbers are [on Hugging Face](https://huggingface.co/datasets/seodomaintools/ai-crawler-blocking), ready to load in Python.
 
 ## <img src="img/ic-source.svg" width="28" alt=""> How We Checked
 
